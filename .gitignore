@@ -1,0 +1,20 @@
+node_modules/
+dist/
+coverage/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Prisma
+prisma/*.db
